@@ -19,7 +19,7 @@
 * Planets
   * Luma and its moons, Aris and Qun
   * Trelan
-  * Teal and its moon <unnamed>
+  * Teal and its moon unnamed
   * Helgan, its moon, Kimi
 
 * Timeline
