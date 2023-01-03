@@ -1,6 +1,12 @@
-**[Home](https://github.com/OmegawSquareBrackets/Horizons-Edge/wiki)**
+** - [Home](https://github.com/OmegawSquareBrackets/Horizons-Edge/wiki) -**
 * Factions
-  * LCN - [Luma Coalition Navy]
-  * UFN - [United Federation of Nations]
-  * SMI - [Scarlet Militant Industries]
-  * USCS - [United States Confederated Systems]
+  * LCN
+  * UFN
+  * SMI
+  * USCS
+* Shipyards
+  * ONRC
+  * OSF
+  * SAE
+  * SDC
+  * LCN
