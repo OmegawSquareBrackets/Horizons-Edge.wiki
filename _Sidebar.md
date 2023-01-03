@@ -1,4 +1,4 @@
-** - [Home](https://github.com/OmegawSquareBrackets/Horizons-Edge/wiki) -**
+**[Home](https://github.com/OmegawSquareBrackets/Horizons-Edge/wiki)**
 * Factions
   * LCN
   * UFN
