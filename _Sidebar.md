@@ -3,4 +3,4 @@
   * LCN - [Luma Coalition Navy]
   * UFN - [United Federation of Nations]
   * SMI - [Scarlet Militant Industries]
-  * USCS - [United States of Confederated Systems]
+  * USCS - [United States Confederated Systems]
