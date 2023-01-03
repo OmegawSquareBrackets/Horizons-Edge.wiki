@@ -4,9 +4,26 @@
   * UFN
   * SMI
   * USCS
+
 * Shipyards
   * ONRC
   * OSF
   * SAE
   * SDC
   * LCN
+
+* Notable Vessels
+  * LCN - Warhammer
+  * LCN - Morningstar
+
+* Planets
+  * Luma and its moons, Aris and Qun
+  * Trelan
+  * Teal and its moon <unnamed>
+  * Helgan, its moon, Kimi
+
+* Timeline
+  * The Exodus
+  * x
+  * x
+  * x
