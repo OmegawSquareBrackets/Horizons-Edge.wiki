@@ -1,6 +1,6 @@
 **[Home](https://github.com/OmegawSquareBrackets/Horizons-Edge/wiki)**
 * Factions
-  * LCN
+  * [LCN](Luma-Coalition-Navy)
   * UFN
   * SMI
   * USCS
