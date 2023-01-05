@@ -5,7 +5,7 @@
   * [SMI](Scarlet-Militant-Industries)
   * [USCS](United-States-of-the-Confederated-Systems)
 
-* Shipyards
+* Manufacturer
   * [ONRC](Olympus-Naval-Retrofits-and-Construction)
   * [OSF](Opulence-Star-Faring)
   * SAE
