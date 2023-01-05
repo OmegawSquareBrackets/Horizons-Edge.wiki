@@ -15,6 +15,7 @@
 * Notable Vessels
   * LCN - Warhammer
   * LCN - Morningstar
+  * [SMI - Archon](SMI-Archon-Battlecruiser)
 
 * Planets
   * Luma and its moons, Aris and Qun
