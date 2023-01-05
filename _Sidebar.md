@@ -23,6 +23,10 @@
   * Teal and its moon unnamed
   * Helgan, its moon, Kimi
 
+* Notable Locations
+  * LCN Oberon
+  * ONRC Olympus
+
 * Timeline
   * The Exodus
   * x
