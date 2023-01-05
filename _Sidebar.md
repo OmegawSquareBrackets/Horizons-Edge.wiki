@@ -10,7 +10,7 @@
   * OSF
   * SAE
   * SDC
-  * LCN
+  * LCA
 
 * Notable Vessels
   * LCN - Warhammer
