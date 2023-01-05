@@ -1,5 +1,15 @@
-The ONRC effort is the defacto governmental power of a large portion of the Luma system, originating from the first pioneers to reach the system via the colony ship: Asphodel.
+### **Background:**
 
-Originally a research firm developing Jump Drive technology, the ONR changed its objectives after a Artificial Data Projection warned of an impending resource crisis that would render the system uninhabitable and kill billions. Rather than attempting to reverse the damage, they opted to journey to a new system in which to call home, and after years found three candidates, with the Luma system being the closest.
 
-After decades in hypersleep on board the Asphodel, followed by further decades of rebuilding and A gradual trickle of new arrivals. The ONRC stands as one of the largest factions in the system, tasked with defending what they found by any means necessary, totalling upwards of 70 warships, spread around over a dozen stations
+xxxx
+
+
+
+### **Description:**
+
+
+xxxx
+
+
+
+### **Vessels:**
