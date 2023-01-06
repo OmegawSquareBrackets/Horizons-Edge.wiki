@@ -21,4 +21,4 @@ Although the majority of its forces are based around the Gas Giant, the LCN stil
 
 + The LCN is allied with the United Federation of Nations; a large military faction based primarily around Helghan sporting a fleet of similar size and capabilities, but slightly more modernized.
 + The LCN are rivals with the USCS, but mostly unhostile. The United States of Confederated Systems is the ruling body of Teal, (a planet in the inner orbit of Luma Major) sporting a smaller but highly modernized warship flotilla.
-+ The LCN are aggressive towards the SMI, a colonial faction on X, a small moon of Luma-. The Scarlet Militia possess an armada of capable industrial warships that balances their size disadvantage against larger opposition.
++ The LCN are aggressive towards the SMI, a colonial faction on Tohil, a small moon of Luma-. The Scarlet Militia possess an armada of capable industrial warships that balances their size disadvantage against larger opposition.
