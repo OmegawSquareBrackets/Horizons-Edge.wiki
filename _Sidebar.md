@@ -2,7 +2,7 @@
 * Factions
   * [LCN](Luma-Coalition-Navy)
   * [UFN](United-Federation-of-Nations)
-  * [SMI](Scarlet-Militant-Industries)
+  * [CRT](Colonial-Republic-of-Tohil)
   * [USCS](United-States-of-the-Confederated-Systems)
 
 * Manufacturer
