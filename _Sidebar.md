@@ -7,6 +7,7 @@
 
 * Manufacturer
   * [ONRC](Olympus-Naval-Retrofits-and-Construction)
+  * [SMI](Scarlet-Militant-Industries)
   * [OSF](Opulence-Star-Faring)
   * SAE
   * SDC
