@@ -19,7 +19,7 @@
   * [SMI - Archon](SMI-Archon-Battlecruiser)
 
 * Planets
-  * [Luma Minor](Luma-Minor) and its moons, Qun & [Tohil](Tohil)
+  * [Luma Minor](Luma-Minor) and its moons, Aris, Qun & [Tohil](Tohil)
   * Trelan
   * Teal and its moon unnamed
   * Helgan, its moon, Kimi
