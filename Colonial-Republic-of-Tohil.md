@@ -2,6 +2,8 @@
 
 >" The CRT was one of the latest of major factions to arrive in the Luma system, when it arrived it expected the Luma System to be uninhabited but found the LCN in control. The CRT Settled on Tohil, a desolate moon, due to it being one of the few planets left untouched. The LCN treated Tohil as its territory and thus started taxing CRT as a citizen under its domain. This led to the CRT Destroying LCN outposts in proximity of Tohil to declare its sovereignty.
 
+More to be Written
+
 ### **Description:**
 
 To be written
