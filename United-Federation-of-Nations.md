@@ -5,3 +5,38 @@ The first faction they would meet in the new system would be a faction known as 
 The UFN stance on the rest of the system would be somewhat isolationist mostly keeping to the space around Heligan. However, the UFN would have 1 battlegroup called battle group Theta made up of 1 Washington class heavy cruiser, 2 Trenton class light cruisers, and 2 Yorktown MK2s  stationed around Luma to protect trade and to work as a mobile forward operating post for the UFN. 
 The UFON Military would be made up of 2 branches both reporting to the president station on Kimi. The UFA(United Federation Army) Would be a station on Hellegan with the main purpose to keep the Uranium mines in order. However, there would still be some huge military complex spread throughout the planet that could at a minute's notice pack up into large cargo haulers and move to a war zone.
 
+## The UFN(United Federation Navy)
+
+ the main force of the UFON. The UFN would be made up of 45 ships:
+2 Battleships 
+5 heavy cruisers 
+10 Light cruisers 
+2 Light Carriers 
+18 destroyers 
+5 Corvettes 
+1 (classified)
+The UFN would be spread out into small battlegroups around Heligan and would also escort trade routes. 
+
+The biggest battlegroup(Battlegroup Alpha)
+ is made up of 2 Eisenhower Class Battleships, 2 Washington Class heavy cruisers, 3 Trenton Class Light cruisers, and 5 Yorktown mk2s. Battlegroup Alpha also known as Home Fleet would be the battlegroup with the job of protecting the capital city.
+Another known Battle Group is  Battle Group Theta
+ Battle Group Theta made up of 1 Washington class heavy cruiser, 2 Trenton class light cruisers, and 2 Yorktown MK2s 
+
+### UFN Ship Generations 
+
+U.F.N. Gen 1 (Early UFN) Current
+UFN Enterprise Light Carrier
+UFN Yorktown Class Destoyer mk1
+UFN Trinty Stealth Corvette
+
+U.F.N. Gen 1.5 (Pre War ships) Current
+UFN Washington class Heavy Cruiser
+UFN Trenton Class Light Cruiser
+UFN Eisenhower Class Battleship
+UFN Yorktown Class Destoyer MK2
+
+U.F.N. Gen 2.0 (Mid War ships)
+UFN Richmond Class Battlecruiser
+UFN Madison class corvette 
+
+
